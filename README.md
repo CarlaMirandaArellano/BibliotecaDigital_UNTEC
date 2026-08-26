@@ -32,8 +32,5 @@ Accede en: http://localhost:8080/biblioteca-digital/login
 
 ## Estructura del proyecto
 
-   dao/      LibroDAO, UsuarioDAO, PrestamoDAO
-   filtro/   AuthFilter
-   modelo/   Libro, Usuario, Prestamo
-   servlet/  LoginServlet, LibroServlet, PrestamoServlet
-   util/     ConexionDB
+  <img width="796" height="336" alt="Captura de pantalla 2026-08-26 a la(s) 3 16 31 p  m" src="https://github.com/user-attachments/assets/e2010c65-c8ec-4ae7-ab97-4b2716a87ed3" />
+
