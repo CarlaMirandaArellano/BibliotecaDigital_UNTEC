@@ -21,6 +21,7 @@ Si tus credenciales son distintas a root/root, edita:
 ## Compilar y desplegar
 
    mvn clean package
+   
    cp target/biblioteca-digital.war /ruta/a/tomcat/webapps/
 
 Accede en: http://localhost:8080/biblioteca-digital/login
